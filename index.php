@@ -6,15 +6,6 @@
     <title>Document</title>
 </head>
 <body>
-    <form action="salvar_cadastro.php" method="get">
-        <pre>
-        <label for="">Nome:</label>
-        <input type="text" name="nome">
-        <label for="">E-mail</label>
-        <input type="email" name="email">
-         <label for="">telefone</label>
-        <input type="text" name="telefone">
-        <input type="submit" value="Enviar">   <input type="reset" value="Limpar">
-</form>
-        </body>
+  <?php include "menu.php";?>
+</body>
 </html>
